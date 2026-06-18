@@ -1,0 +1,107 @@
+.main {
+  max-width: 600px;
+  margin: auto;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  line-height: 1.5;
+  color: white;
+  text-align: center;
+  align-items: center;
+}
+
+img {
+  width: 100%;
+}
+
+input,
+button {
+  font: inherit;
+  border-radius: 5px;
+}
+
+button {
+  padding-inline: 20px;
+  cursor: pointer;
+}
+
+body {
+  background: url("img/wp8115494-asoiaf-wallpapers.png") no-repeat center fixed;
+  background-size: cover;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: x-large;
+  font-weight: 500;
+}
+
+h2 {
+  font-size: large;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 450;
+  margin-top: 0;
+}
+
+a:link {
+  color: bisque;
+  gap: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-weight: 300;
+  font-size: large;
+  margin-inline: 15px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.padding {
+  background-color: rgba(230, 143, 143, 0.5);
+  color: white;
+  color: black;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  line-height: 1.5;
+  padding: 20px;
+  max-width: 650px;
+  margin: auto;
+  border-radius: 25px;
+}
+
+.nav {
+  text-decoration: none;
+  font-size: larger;
+  text-align: center;
+}
+
+.small {
+  text-align: center;
+  font-size: larger;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 150;
+  color: black;
+}
+
+p {
+  text-align: center;
+  font-size: x-large;
+  font-family: fantasy;
+  color: white;
+}
+
+hr {
+  width: 500px;
+}
+
+img {
+  width: 650px;
+}
+
+image {
+  margin-top: 20px;
+}
